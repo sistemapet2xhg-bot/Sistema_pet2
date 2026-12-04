@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar — PetAgenda</title>
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js"></script>
+</head>
+<body>
+  <main class="auth-tela">
+    <div class="auth-card">
+      <div class="logo" id="nomeSistema">PetAgenda</div>
+      <p class="sub">Agenda e gestão para o seu pet shop</p>
+
+      <div class="abas">
+        <button type="button" class="ativa" data-aba="entrar">Entrar</button>
+        <button type="button" data-aba="criar">Criar conta</button>
+      </div>
+
+      <form id="formAuth">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" required autocomplete="email" placeholder="voce@petshop.com">
+        <label for="senha">Senha</label>
+        <input id="senha" name="senha" type="password" required minlength="6" autocomplete="current-password" placeholder="mínimo 6 caracteres">
+        <div style="margin-top:16px"><button class="btn bloco" id="btnAuth" type="submit">Entrar</button></div>
+        <div class="msg" id="msg"></div>
+      </form>
+      <p style="text-align:center;margin-top:14px;font-size:14px">
+        <a href="#" id="esqueci">Esqueci minha senha</a>
+      </p>
+    </div>
+  </main>
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>
