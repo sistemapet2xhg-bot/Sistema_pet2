@@ -5,10 +5,10 @@
 // =====================================================================
 window.PETAGENDA_CONFIG = {
   // "Project URL"
-  SUPABASE_URL: 'https://SEU-PROJETO.supabase.co',
+  SUPABASE_URL: 'https://jcxbfwicziigptbuzhju.supabase.co',
 
   // "anon public" key (esta chave PODE ficar no site; a segurança é feita pelo RLS do banco)
-  SUPABASE_ANON_KEY: 'COLE-AQUI-SUA-CHAVE-ANON',
+  SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpjeGJmd2ljemlpZ3B0YnV6aGp1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY0MTQ1NjgsImV4cCI6MjExMTk5MDU2OH0.Oz-XMkS4BNtdaYix0YueIXysX2x_YKFJexZbMcNCyzE',
 
   // Nome da SUA marca (aparece no login e no rodapé)
   NOME_SISTEMA: 'PetAgenda',
